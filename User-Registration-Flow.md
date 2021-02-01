@@ -1,4 +1,7 @@
+# General concept
+
 Upon registration, a user should provide the following information:
+
 - email
 - username
 - full name
