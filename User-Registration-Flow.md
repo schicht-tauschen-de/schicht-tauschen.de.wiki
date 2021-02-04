@@ -2,9 +2,9 @@
 
 Upon registration, a user should provide the following information:
 
-- email
-- username
 - login
+- password
+- email
 - full name
 
 after registration, he can add multiple companies to his profile. this enables him to share shifts for multiple workplaces under one account.
