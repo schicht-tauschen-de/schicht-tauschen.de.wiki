@@ -15,11 +15,17 @@ after registration, he can add multiple companies to his profile. this enables h
 1. POST call to registration endpoint
    1. request body
       1. username
+      2. password
       2. full name
       3. email address
    2. response body
-      1. status
-      2. user ID
+      1. status (true/false)
+1. GET call to activation endpoint
+   1. path parameters
+      1. user ID
+      2. pending action key
+   2. response body
+      1. status (true/false)
 2. GET call to available-departments endpoint
    1. response body
       1. available companies with their departments
