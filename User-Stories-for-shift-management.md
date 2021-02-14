@@ -11,7 +11,7 @@
 - to user
 - related offer of type (SEARCH) for your colleagues to match
 
-## (SWAP) Offer your availability for other colleagues to send shifts to you
+## (SEARCH) Offer your availability for other colleagues to send shifts to you
 ### Properties
 - time and date
 - shift length (in hours)
